@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>English Master - Aprende Inglés Fácil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color: #f4f6f9;
+        }
+
+        header{
+            background: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav{
+            background: #142c6e;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover{
+            color: #ffcc00;
+        }
+
+        .hero{
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(to right, #2563eb, #1e40af);
+            color: white;
+        }
+
+        .hero h1{
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .btn{
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ffcc00;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        section{
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .cards{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card{
+            background: white;
+            padding: 25px;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            margin-bottom: 15px;
+            color: #1e3a8a;
+        }
+
+        form{
+            max-width: 400px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea{
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button{
+            padding: 10px;
+            background: #1e3a8a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #142c6e;
+        }
+
+        footer{
+            background: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px){
+            .cards{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>English Master</h2>
+    <p>Aprende inglés de manera fácil, rápida y divertida</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#niveles">Niveles</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+    <h1>¡Empieza a hablar inglés hoy!</h1>
+    <p>Clases online y presenciales para todos los niveles</p>
+    <a href="#contacto" class="btn">Inscribirme</a>
+</section>
+
+<section id="niveles">
+    <h2>Nuestros Niveles</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Básico</h3>
+            <p>Aprende vocabulario esencial, saludos y frases cotidianas.</p>
+        </div>
+        <div class="card">
+            <h3>Intermedio</h3>
+            <p>Mejora tu gramática, comprensión auditiva y conversación.</p>
+        </div>
+        <div class="card">
+            <h3>Avanzado</h3>
+            <p>Domina el inglés profesional y académico.</p>
+        </div>
+    </div>
+</section>
+
+<section id="servicios">
+    <h2>¿Qué Ofrecemos?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Clases en Vivo</h3>
+            <p>Sesiones dinámicas con profesores certificados.</p>
+        </div>
+        <div class="card">
+            <h3>Material Digital</h3>
+            <p>Acceso a libros, ejercicios y recursos interactivos.</p>
+        </div>
+        <div class="card">
+            <h3>Certificación</h3>
+            <p>Obtén tu certificado al completar el curso.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 English Master - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
